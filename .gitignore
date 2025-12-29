@@ -1,15 +1,25 @@
+# Python
 venv/
 __pycache__/
 *.pyc
 
+# Logs
 *.log
+PyWhatKit_DB.txt
 
-
+# Build / Executables
+build/
+dist/
 *.exe
+*.spec
 
+# Configs (real)
 config.json
 min_stock.json
 
+# Data (real exports)
+stock_export.csv
 
+# OS
 .DS_Store
 Thumbs.db
